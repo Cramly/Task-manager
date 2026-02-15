@@ -1,0 +1,14 @@
+/Users/albert_oganyan/Desktop/ChatGPT/bin/Debug/net10.0/ChatGPT
+/Users/albert_oganyan/Desktop/ChatGPT/bin/Debug/net10.0/ChatGPT.deps.json
+/Users/albert_oganyan/Desktop/ChatGPT/bin/Debug/net10.0/ChatGPT.runtimeconfig.json
+/Users/albert_oganyan/Desktop/ChatGPT/bin/Debug/net10.0/ChatGPT.dll
+/Users/albert_oganyan/Desktop/ChatGPT/bin/Debug/net10.0/ChatGPT.pdb
+/Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ChatGPT.GeneratedMSBuildEditorConfig.editorconfig
+/Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ChatGPT.AssemblyInfoInputs.cache
+/Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ChatGPT.AssemblyInfo.cs
+/Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ChatGPT.csproj.CoreCompileInputs.cache
+/Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ChatGPT.dll
+/Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/refint/ChatGPT.dll
+/Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ChatGPT.pdb
+/Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ChatGPT.genruntimeconfig.cache
+/Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ref/ChatGPT.dll

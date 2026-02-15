@@ -12,3 +12,4 @@
 /Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ChatGPT.pdb
 /Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ChatGPT.genruntimeconfig.cache
 /Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ref/ChatGPT.dll
+/Users/albert_oganyan/Desktop/ChatGPT/obj/Debug/net10.0/ChatGPT.sourcelink.json
